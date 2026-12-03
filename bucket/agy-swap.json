@@ -1,33 +1,33 @@
 {
-  "version": "3.0.1",
-  "description": "Switch Google Antigravity CLI and IDE accounts, monitor live model quotas, and run supervised auto-swap from your terminal",
-  "homepage": "https://agy-swap.aklkbqx.com",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/aklkbqx/agy-swap/releases/download/v3.0.1/agy-swap_v3.0.1_windows_amd64.exe#/agy-swap.exe",
-      "hash": "d00e80ac6b235218fb2e2a1093a7742959344eb50a99067f4a56f0df6da564cc"
-    },
-    "arm64": {
-      "url": "https://github.com/aklkbqx/agy-swap/releases/download/v3.0.1/agy-swap_v3.0.1_windows_arm64.exe#/agy-swap.exe",
-      "hash": "0787adc8c222ff5541e2cbe608b660d5717d50adeb87e02102b3dd9e0762edab"
-    }
-  },
-  "bin": "agy-swap.exe",
-  "checkver": {
-    "github": "https://github.com/aklkbqx/agy-swap"
-  },
-  "autoupdate": {
+    "version": "3.0.2",
+    "description": "Switch Google Antigravity CLI and IDE accounts, monitor live model quotas, and run supervised auto-swap from your terminal",
+    "homepage": "https://agy-swap.aklkbqx.com",
+    "license": "MIT",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/aklkbqx/agy-swap/releases/download/v$version/agy-swap_v$version_windows_amd64.exe#/agy-swap.exe"
-      },
-      "arm64": {
-        "url": "https://github.com/aklkbqx/agy-swap/releases/download/v$version/agy-swap_v$version_windows_arm64.exe#/agy-swap.exe"
-      }
+        "64bit": {
+            "url": "https://github.com/aklkbqx/agy-swap/releases/download/v3.0.2/agy-swap_v3.0.2_windows_amd64.exe#/agy-swap.exe",
+            "hash": "58a564f20d5b4fb634224033d17fbe820c0adaf06ef7cbfe6550d6631cf1861b"
+        },
+        "arm64": {
+            "url": "https://github.com/aklkbqx/agy-swap/releases/download/v3.0.2/agy-swap_v3.0.2_windows_arm64.exe#/agy-swap.exe",
+            "hash": "e59dd32e00912dd9740dd329dc69d22c42b9fbc15627a107d0aa218392ee9694"
+        }
     },
-    "hash": {
-      "url": "https://github.com/aklkbqx/agy-swap/releases/download/v$version/checksums.txt"
+    "bin": "agy-swap.exe",
+    "checkver": {
+        "github": "https://github.com/aklkbqx/agy-swap"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/aklkbqx/agy-swap/releases/download/v$version/agy-swap_v$version_windows_amd64.exe#/agy-swap.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/aklkbqx/agy-swap/releases/download/v$version/agy-swap_v$version_windows_arm64.exe#/agy-swap.exe"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/aklkbqx/agy-swap/releases/download/v$version/checksums.txt"
+        }
     }
-  }
 }
